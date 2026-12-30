@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite it using this metadata."
+title: "ATLAS: Adaptive Transaction-Level Authorization and Security"
+type: software
+authors:
+  - family-names: Mukherjee
+    given-names: Sumit
+version: "0.2"
+date-released: 2026-12-29
+repository-code: "https://github.com/summu1985/atlas-security-research"
+url: "https://summu1985.github.io/research/atlas-week-1/"
+keywords:
+  - execution-time authorization
+  - adaptive security
+  - synthetic simulation
