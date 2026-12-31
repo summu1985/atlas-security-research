@@ -101,3 +101,9 @@ Mukherjee, S. (2026). *ATLAS: Adaptive Transaction-Level Authorization and Secur
 Independent research; views are personal. Public visibility does not imply a
 license for redistribution or derivative works. A reuse license has not yet
 been selected.
+
+## Follow-up: hands-on execution-time labs (December 2026)
+
+The original v0.2 research and tagged results remain reproducible as described
+above. For the separate SecurePay v0.1 and Policy Studio / Incident Designer v0.5
+experiments, see [ATLAS Labs, source, downloads and reproducibility](ATLAS_LABS.md).
